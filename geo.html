@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Geospatial Engineering — Okware Tom Polycarp</title>
-  <meta name="description" content="Flood mapping in Nyatike, boundary validation, Tana River, and satellite mineral studies.">
+  <meta name="description" content="Flood mapping in Nyatike, checking machine-learning outlines of buildings and fields against imagery, Tana River, and satellite mineral studies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;1,400&family=Instrument+Serif&display=swap" rel="stylesheet">
@@ -38,21 +38,21 @@
     <div class="shell">
       <p class="kicker">Geospatial, software and data engineer</p>
       <h1>Geospatial Engineering</h1>
-      <p class="intro">My background starts in Geospatial Engineering, where I built an end-to-end remote sensing workflow for Nyatike, Migori—fusing Sentinel-1 SAR (for all-weather flood detection) with a Sentinel-2 Random Forest land-cover model across 4,366 hectares (91.8% validation accuracy). Post-graduation, I took those spatial data pipelines into boundary mapping, county health analytics, and mineral studies.</p>
+      <p class="intro">My background starts in Geospatial Engineering at the University of Nairobi. The final-year project, May 2025, mapped flood extent and damage in Nyatike, Migori. I could not check those maps on the ground. I am now building RealitySync, so machine-learning outlines of buildings and fields can be checked against satellite or aerial imagery. The same remote-sensing work includes county health analytics and a mineral study.</p>
       <div class="list">
         <article class="entry">
           <div class="entry-top"><span class="tag">Floods</span><span class="tag">Degree project</span></div>
           <h2>Nyatike, Migori</h2>
-          <p class="summary">The rivers Kuja and Migori break their banks, and a ground count of every household is too slow for the people who have to respond.</p>
-          <p class="detail">I mapped the water with Sentinel-1, classified the land cover with Sentinel-2, and subtracted one from the other so the damaged classes were visible. Earth Engine ran the processing. The report is the University of Nairobi final project, May 2024. I can walk through it.</p>
+          <p class="summary">The rivers Kuja and Migori break their banks. By the time I could go and look, the water had gone, and the satellite may not have passed while the area was flooded.</p>
+          <p class="detail">I mapped flood extent from Sentinel-1 and land cover from Sentinel-2 with a Random Forest classifier, then combined the two to assess the damage. Earth Engine ran the processing. This is the University of Nairobi final-year project, May 2025.</p>
           <p class="stack">Sentinel-1 · Sentinel-2 · Google Earth Engine · Random Forest</p>
         </article>
         <article class="entry">
-          <div class="entry-top"><span class="tag">Boundaries</span><span class="tag">Public</span></div>
+          <div class="entry-top"><span class="tag">Outlines</span><span class="tag">Open source</span></div>
           <h2>RealitySync</h2>
-          <p class="summary">Kenya’s administrative boundaries, from the country down through the county to the sub-county, need someone willing to say a polygon is wrong before it is used to train a model.</p>
-          <p class="detail">RealitySync does that check, keeps the curated set, and shows it on a MapLibre map. dbt holds the models on PostGIS. Docker, Terraform, and Cloud Build ship it, with Nginx in front. The paper was accepted as a poster at IEEE AP-GARSS 2026 in Qingdao.</p>
-          <p class="stack">FastAPI · PostGIS · rasterio · TiTiler · dbt · MapLibre · Docker · Terraform · Cloud Build</p>
+          <p class="summary">Machine-learning outlines of buildings and fields are often a few meters off, especially on irregular plots. RealitySync is the map where those outlines are checked against the satellite or aerial image they came from. It is still under development.</p>
+          <p class="detail">A model, or a person, produces the polygon. The site scores how well the boundary matches the pixels and sends the weak ones to a reviewer. The reviewer adjusts the vertices until the outline sits on the image. The model’s original outline and the corrected one are both kept, and the corrections become training data. dbt holds the models on PostGIS. Docker and Terraform deploy it on GCP Cloud Run. The paper was accepted as a poster at IEEE AP-GARSS 2026.</p>
+          <p class="stack">Python · FastAPI · PostgreSQL · PostGIS · dbt · Cloud-Optimized GeoTIFF · Next.js · MapLibre · Docker · Terraform · Cloud Run</p>
           <p class="links"><a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </article>
         <article class="entry">
@@ -91,7 +91,7 @@
         </li>
         <li>
           <strong>Maps in the browser</strong>
-          <span>Next.js with MapLibre for reviewing boundaries and county signals.</span>
+          <span>Next.js with MapLibre for checking building and field outlines against satellite or aerial imagery, and for county signals.</span>
         </li>
         <li>
           <strong>Earth Engine notebooks</strong>

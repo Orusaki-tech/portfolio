@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Okware Tom Polycarp — Geospatial, software and data engineer</title>
+  <title>Okware Tom Polycarp — Geospatial engineer and software developer</title>
   <meta name="description" content="Okware Tom Polycarp, geospatial, software and data engineer. Spatial data, APIs, and cloud deploys, between Nairobi and Kampala.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,13 +40,13 @@
   <main id="content">
     <div class="shell">
       <h1>Okware Tom Polycarp</h1>
-      <p class="role">Geospatial, software and data engineer.</p>
-      <p class="intro">I am a geospatial, software and data engineer who bridges spatial data, backend/full-stack engineering, and cloud infrastructure. With a BSc in Geospatial Engineering from the University of Nairobi and a Kubernetes &amp; Cloud Native Associate (KCNA) credential, I specialize in turning raw data and spatial datasets into automated pipelines, APIs, and production web applications. My work spans validating administrative boundaries in RealitySync (using PostGIS, dbt, GeoJSON, and GCP Cloud Build, accepted for IEEE AP-GARSS 2026), architecting multi-worker systems like EventFlow, building an agricultural market data ETL API (Pulse Price AI, winner of the Africa AI Week Hackathon 2025), and shipping a live full-stack ERP for Shwari Phones / Affordable Gadgets KE on GCP with Docker and Terraform.</p>
+      <p class="role">Geospatial engineer and software developer.</p>
+      <p class="intro">My main interest is model validation. In my final-year project I could not check the flood maps on the ground: the water in Nyatike had gone, and the satellite may not have passed while the area was flooded. I then designed, built, and deployed the storefront and ERP for Shwari Phones / Affordable Gadgets KE, where I am Lead Software Engineer from January 2025. The storefront has had 844 registered users since June, and a Grafana dashboard shows how they behave. I am now building RealitySync, a map for checking machine-learning outlines of buildings and fields against satellite or aerial imagery, and turning the corrections into training data. The poster was accepted for IEEE AP-GARSS 2026.</p>
       <p class="section-label">What I am best suited for</p>
       <ul class="capabilities">
         <li>
           <strong>Geospatial Software / Cloud GIS Engineer</strong>
-          <span>Roles that need someone who understands spatial data (PostGIS, GeoJSON, Rasterio, administrative boundaries) and can write production Python/TypeScript code, build APIs, and automate data pipelines—rather than relying solely on point-and-click GIS tools.</span>
+          <span>Roles that need someone who understands spatial data (PostGIS, GeoJSON, Rasterio, satellite imagery) and can write production Python/TypeScript code, build APIs, and automate data pipelines—rather than relying solely on point-and-click GIS tools.</span>
         </li>
         <li>
           <strong>Spatial Data / Data &amp; ETL Engineer</strong>
@@ -90,18 +90,18 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Shop</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets</h2>
-            <p class="summary">Staff were receipting sales, stock, and the day’s money by hand, across 200 to 500 products, and enquiries were dying in chat. Browsing, comparing four phones, and leaving a lead is the storefront. Stock, orders, returns, and the day’s money are the console. M-Pesa and Pesapal take the payment.</p>
-            <a class="shot-link" href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">
+            <p class="summary">Staff were recording sales, stock, and the day’s cash by hand. I built the ERP in Django REST and Next.js, with separate roles for sales, stock, and finance. Buyers of second-hand phones wanted to check a phone’s condition before paying, so the storefront went from direct checkout to a WhatsApp enquiry. Cart adds rose from an average of 14 a month before June to 37 a month after, and 844 users have registered since June, as of 14 December 2026.</p>
+            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
               <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
             </a>
             <p class="links">
-              <a href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Storefront</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">Firm</span><span class="tag">Live</span></div>
             <h2>FELBright &amp; Co.</h2>
-            <p class="summary">An accounting firm needed a public site, a CPA academy, and a place for students and faculty to sign in. I built those three. It is live at felbright.com.</p>
+            <p class="summary">FELBright &amp; Co., an accounting firm, needed a public site, a CPA academy, and reading groups, with sign-in for students and faculty. I built those. It is live at felbright.com.</p>
             <a class="shot-link" href="https://felbright.com" target="_blank" rel="noopener noreferrer">
               <img class="shot" src="images/felbright.png" alt="FELBright and Co. homepage, with audit, tax, and CPA Academy services." width="1280" height="800">
             </a>
@@ -119,7 +119,7 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Events</span><span class="tag">Private</span></div>
             <h2>EventFlow</h2>
-            <p class="summary">Someone needs a place to find an event. The person putting it on needs listings, tickets, and payouts. That is the public page and the organiser desk. I watch the API from Grafana when it gets slow or starts failing. The organiser desk stays private.</p>
+            <p class="summary">Many people find events on Instagram and TikTok and have no easy way to save them. EventFlow reads the poster, pulls out details such as the ticket price, and adds the event to the user’s calendar with reminders. Organisers get the links connected to their posts. Prometheus and Grafana watch the API. The code stays private.</p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">Ministry</span><span class="tag">Private</span></div>
@@ -136,28 +136,28 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Next.js</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets storefront</h2>
-            <p class="summary">Enquiries were dying in chat. A shopper needed search, filters, a comparison of four products, and a checkout that becomes a sales lead. That is the Next.js shop.</p>
-            <a class="shot-link" href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">
+            <p class="summary">Buyers of second-hand phones wanted to check a phone’s condition before paying, so the Next.js storefront went from direct checkout to a WhatsApp enquiry. Cart adds rose from an average of 14 a month before June to 37 a month after. 844 users have registered since June, as of 14 December 2026.</p>
+            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
               <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
             </a>
             <p class="links">
-              <a href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Storefront</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">React</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets admin</h2>
-            <p class="summary">Sales, stock, and the day’s money were still being receipted by hand. The admin is products, units, orders, leads, promotions, delivery, returns, and the money, with sales, stock, and finance as separate roles. The console stays private.</p>
+            <p class="summary">Sales, stock, and the day’s cash were being recorded by hand. The admin has separate roles for sales, stock, and finance, JWT login, and dashboards for stock and finances. The console stays private.</p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">Next.js</span><span class="tag">Private</span></div>
             <h2>EventFlow web</h2>
-            <p class="summary">The public needed a place to find an event, and the organiser needed listings, tickets, and payouts, including on a phone. Next.js is the site and the organiser console. A React Native app sits with the site. The organiser desk and the code stay private.</p>
+            <p class="summary">Next.js is the page where a poster becomes a saved event, with the ticket price and a calendar reminder. Organisers see the links connected to their posts. The code stays private.</p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">MapLibre</span><span class="tag">Public code</span></div>
             <h2>RealitySync map</h2>
-            <p class="summary">A boundary is only useful once someone can sit with it and say whether it is good enough to keep. This Next.js and MapLibre screen is that sitting.</p>
+            <p class="summary">A machine-learning outline of a building or a field has to be seen on the image it came from. This Next.js and MapLibre screen scores the polygon, sends the weak ones to a reviewer, and lets them drag the vertices. The model’s original outline and the corrected one are both kept. It is still under development.</p>
             <p class="links">
               <a href="geo.html">Geospatial write-up</a>
               <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -166,7 +166,7 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Vite</span><span class="tag">Live</span></div>
             <h2>FELBright, SCALE, and the ministry site</h2>
-            <p class="summary">FELBright needed a public site and a sign-in. SCALE’s editors needed the page and the content studio in one app, or a sentence waited on a developer. The ministry needed a page a visitor could read. React and Vite for FELBright and the ministry. TanStack Start for SCALE.</p>
+            <p class="summary">FELBright needed a public site, a CPA academy, reading groups, and sign-in for students and faculty. SCALE’s staff in Luweero needed to change a sentence without waiting on a developer, so they edit the site in the browser. The ministry needed a page a visitor could read.</p>
             <p class="links">
               <a href="https://felbright.com" target="_blank" rel="noopener noreferrer">felbright.com</a>
               <a href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">SCALE</a>
@@ -182,21 +182,21 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Django</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets API</h2>
-            <p class="summary">Staff were receipting inventory and orders by hand, across 200 to 500 products. Django keeps both. M-Pesa STK push, callbacks, refunds, and Pesapal replaced the handwritten receipt. A TypeScript client generated from the OpenAPI spec keeps the shop and the admin on the same API. The code stays private. The public reference covers the catalogue, search, and a financing enquiry. Payments and staff routes are not in it.</p>
+            <p class="summary">Payments were being receipted by hand. Django REST records each M-Pesa payment when it is made, including STK push, callbacks, and refunds, and Pesapal. JWT login with role-based access keeps sales, stock, and finance apart. A TypeScript client generated from the OpenAPI spec keeps the shop and the admin on the same API. The code stays private.</p>
             <p class="links">
-              <a href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Storefront</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
               <a href="docs/affordable-gadgets.html">Storefront API reference</a>
             </p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">FastAPI</span><span class="tag">Live</span></div>
             <h2>EventFlow API</h2>
-            <p class="summary">Finding an event, listing it, and selling the ticket were the problem. FastAPI does discovery, listings, and tickets. Stripe takes the payment. Eight background workers take the jobs that should not wait on the request. pgvector finds events by place and by community, Google Maps supplies the traffic, and a Google calendar stays in sync. The organiser desk, the code, and the API reference stay private.</p>
+            <p class="summary">FastAPI reads the event poster, keeps details such as the ticket price, and adds the event to the user’s calendar with reminders. PostgreSQL holds the records and Redis sits beside the API. Prometheus and Grafana watch it. The code stays private.</p>
           </article>
           <article class="entry">
             <div class="entry-top"><span class="tag">FastAPI</span><span class="tag">Public code</span></div>
             <h2>Pulse Price AI</h2>
-            <p class="summary">A farmer on a basic phone could not get the agricultural price, and a messy model response could not be what went out. First place at Africa AI Week 2025. Gemini gathers the prices. A separate FastAPI app only reads them, so the messy response stays in the collector and the price goes out over USSD. The reference lists those two read routes and is not connected to a live server.</p>
+            <p class="summary">Farmers on basic phones could not get market prices. First place at Africa AI Week 2025. I used Gemini to extract prices from unstructured text and served them over USSD through a separate FastAPI service, so a malformed model response never reaches the user.</p>
             <p class="links">
               <a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a href="docs/pulse-price.html">API reference</a>
@@ -207,12 +207,12 @@
 
       <section class="role-block" id="geospatial">
         <h2>Geospatial software and data</h2>
-        <p class="intro">This is the work the degree was for. It started with a flood a ground count could not keep up with. The platforms are where I took that kind of question.</p>
+        <p class="intro">This is the work the degree was for. The flood maps could not be checked on the ground. RealitySync is where I took that problem.</p>
         <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Boundaries</span><span class="tag">Public code</span></div>
+            <div class="entry-top"><span class="tag">Outlines</span><span class="tag">Open source</span></div>
             <h2>RealitySync</h2>
-            <p class="summary">Kenya’s national, county, and sub-county boundaries are only useful once someone has checked them, before they are used to train a model. RealitySync tests the geometry, keeps a curated set, and puts it on a map you can argue with. Accepted as a poster at IEEE AP-GARSS 2026.</p>
+            <p class="summary">Machine-learning outlines of buildings and fields are often a few meters off the image. RealitySync shows each polygon on the satellite or aerial imagery it came from, scores how well the boundary matches the pixels, and sends the weak ones to a reviewer. The reviewer adjusts the vertices until the outline sits on the image. The model’s original outline and the corrected one are both kept, and the corrections become training data. Accepted as a poster at IEEE AP-GARSS 2026. It is still under development.</p>
             <p class="links">
               <a href="geo.html">Full write-up</a>
               <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -258,7 +258,7 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Markets</span><span class="tag">Public code</span></div>
             <h2>Pulse Price AI</h2>
-            <p class="summary">A farmer on a basic phone could not get the price, and the program that asks the model could not be the program that answers the phone. First place at Africa AI Week 2025. The collection job and the API are different programs. Gemini writes prices into SQLite. FastAPI only reads that file, and the price goes out over USSD to a feature phone.</p>
+            <p class="summary">Farmers on basic phones could not get market prices. First place at Africa AI Week 2025. Gemini extracts prices from unstructured text. A separate FastAPI service serves them over USSD, so a malformed model response never reaches the user.</p>
             <p class="links"><a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a></p>
           </article>
           <article class="entry">
@@ -288,9 +288,9 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Deploy</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets</h2>
-            <p class="summary">The cloud bill was the problem, and the API still had to stay up. The storefront and the admin are on Vercel. The API runs in Docker on Google Compute Engine. Terraform stands up the machines, and Cloud Build puts the image there. That deploy brought the cloud bill down by about $300 a month and has held above 99.9% availability.</p>
+            <p class="summary">I deployed the system on GCP Compute Engine with Docker and Terraform. That deploy saves about $40 a month in deployment costs. The storefront is at affordable-gadgetske.com.</p>
             <p class="links">
-              <a href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Storefront</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
           <article class="entry">
@@ -304,7 +304,7 @@
 
       <section class="role-block" id="monitoring">
         <h2>Monitoring</h2>
-        <p class="intro">I would rather see a slow API on a chart than hear about it from a customer.</p>
+        <p class="intro">On the shop, the chart is there to see how customers used the storefront. On EventFlow, it is there to see a slow API before a customer reports it.</p>
         <div class="list">
           <article class="entry">
             <div class="entry-top"><span class="tag">Grafana</span><span class="tag">Live</span></div>
@@ -317,9 +317,9 @@
           <article class="entry">
             <div class="entry-top"><span class="tag">Grafana · k6</span><span class="tag">Live</span></div>
             <h2>Affordable Gadgets dashboards</h2>
-            <p class="summary">The shop needed the API, the business numbers, the funnel, the day, and the load tests visible, before a customer was the one who noticed. One board for the Django API, one for the numbers the business looks at, one for the marketing funnel, one for the day, and one for the k6 load tests. The shop has held above 99.9% availability.</p>
+            <p class="summary">I built a Grafana dashboard to see how customers were using the storefront. After the site moved from direct checkout to a WhatsApp enquiry, cart adds rose from an average of 14 a month before June to 37 a month after. 844 users have registered since June, as of 14 December 2026.</p>
             <p class="links">
-              <a href="https://affordable-gadgets-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Storefront</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
         </div>

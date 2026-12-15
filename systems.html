@@ -42,11 +42,11 @@
       <ul class="capabilities">
         <li>
           <strong>What I look at</strong>
-          <span>On EventFlow: how often the API is called, how slow the slow calls are, and how often it returns an error. On Affordable Gadgets: the Django API, the business numbers, the marketing funnel, the day, and the k6 tests.</span>
+          <span>On EventFlow: how often the API is called, how slow the slow calls are, and how often it returns an error. On Affordable Gadgets: a Grafana board for how customers used the storefront.</span>
         </li>
         <li>
           <strong>How it ships</strong>
-          <span>Docker Compose, GitHub Actions, Terraform, Cloud Build. Caddy sits in front of the EventFlow API. The shop API is Docker on Compute Engine, and that deploy brought the cloud bill down by about $300 a month.</span>
+          <span>Docker Compose, GitHub Actions, Terraform, Cloud Build. Caddy sits in front of the EventFlow API. The shop API is Docker on Compute Engine, and that deploy saves about $40 a month in deployment costs.</span>
         </li>
       </ul>
       <div class="list">
@@ -61,8 +61,8 @@
         <article class="entry">
           <div class="entry-top"><span class="tag">Markets</span><span class="tag">Public</span></div>
           <h2>Pulse Price AI</h2>
-          <p class="summary">A farmer on a basic phone could not get the agricultural price, and a messy model response could not be what they heard. First place at Africa AI Week 2025.</p>
-          <p class="detail">One job asks Gemini for prices and writes SQLite. Another job, FastAPI, only reads that database. The messy response stays in the collector. The price a farmer hears goes out over USSD.</p>
+          <p class="summary">Farmers on basic phones could not get market prices. First place at Africa AI Week 2025.</p>
+          <p class="detail">Gemini extracts prices from unstructured text. A separate FastAPI service serves them over USSD, so a malformed model response never reaches the user.</p>
           <p class="stack">Gemini · FastAPI · SQLAlchemy · Pydantic · SQLite · USSD</p>
           <p class="links"><a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </article>
