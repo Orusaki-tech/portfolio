@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About — Okware Tom Polycarp</title>
-  <meta name="description" content="Okware Tom Polycarp, geospatial, software and data engineer. Spatial data, APIs, and cloud deploys, between Nairobi and Kampala.">
+  <title>About, Okware Tom Polycarp</title>
+  <meta name="description" content="Okware Tom Polycarp builds geospatial data systems and validation tools in Python and TypeScript, between Nairobi, Kenya and Kampala, Uganda.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;1,400&family=Instrument+Serif&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=2">
+  <link rel="stylesheet" href="css/site.css?v=3">
   <script>
     (function () {
       var saved = localStorage.getItem("theme");
@@ -21,7 +21,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="index.html">Okware<span>Nairobi · Kampala</span></a>
+      <a class="wordmark" href="index.html">Okware<span>Nairobi, Kenya and Kampala, Uganda</span></a>
       <div class="header-actions">
         <nav class="desk-nav" aria-label="Primary">
           <a href="index.html">Roles</a>
@@ -39,36 +39,41 @@
       <p class="kicker">About</p>
       <h1>Okware Tom Polycarp</h1>
       <p class="role">Geospatial engineer and software developer.</p>
-      <p class="intro">My main interest is model validation. In my final-year project I could not check the flood maps on the ground: the water in Nyatike had gone, and the satellite may not have passed while the area was flooded. I then designed, built, and deployed the storefront and ERP for Shwari Phones / Affordable Gadgets KE, where I am Lead Software Engineer from January 2025. The storefront has had 844 registered users since June, and a Grafana dashboard shows how they behave. I am now building RealitySync, a map for checking machine-learning outlines of buildings and fields against satellite or aerial imagery, and turning the corrections into training data. The poster was accepted for IEEE AP-GARSS 2026.</p>
+      <p class="headline">Geospatial Software, Data and Cloud Engineer</p>
+      <p class="intro">I build geospatial data systems and validation tools in Python and TypeScript. My main interest is checking whether machine-learning outputs can be trusted when independent ground truth is missing or delayed.</p>
+      <p class="intro">In my final-year project at the University of Nairobi (BSc Geospatial Engineering, conferred September 2025), I mapped flood extent in Nyatike, Migori, using Sentinel-1 radar (4,366 hectares) and Sentinel-2 land cover with a Random Forest classifier (91.78% accuracy, kappa 0.897). The flood receded in days and satellite revisit was too slow to track it, so no independent field survey existed to verify the maps. That gap shaped my current focus on model validation.</p>
+      <p class="intro">Since October 2025 I have worked as Lead Software Engineer at Shwari Phones / Affordable Gadgets KE, where I built and deployed an ERP and storefront using Django REST, PostgreSQL, Next.js, M-Pesa, and Pesapal. The storefront has 844 registered users as of December 2026, and I monitor API and business metrics with Prometheus and Grafana on GCP.</p>
+      <p class="intro">I am currently building RealitySync, a platform that scores machine-learning building and field outlines against satellite or aerial imagery using STAC, rio-tiler, K-means, active contour, and PostGIS, and routes weak predictions to human reviewers so corrections become training data. An abstract on the work was accepted for a poster at the 2026 IEEE AP-GARSS symposium, though I could not attend for lack of travel funds.</p>
+      <p class="intro">I also completed a mineral screening study in western South Sudan using ASTER, ALOS-2, and SRTM, and won the Africa AI Week Hackathon in June 2025 with Pulse Price AI, an agricultural price API. I hold the KCNA (Kubernetes and Cloud Native Associate) certification.</p>
       <p class="section-label">What I am best suited for</p>
       <ul class="capabilities">
         <li>
           <strong>Geospatial Software / Cloud GIS Engineer</strong>
-          <span>Roles that need someone who understands spatial data (PostGIS, GeoJSON, Rasterio, satellite imagery) and can write production Python/TypeScript code, build APIs, and automate data pipelines—rather than relying solely on point-and-click GIS tools.</span>
+          <span>Roles that need someone who works with spatial data (PostGIS, GeoJSON, Rasterio, STAC, satellite imagery) and writes production Python and TypeScript code, builds APIs, and automates data pipelines rather than relying only on point-and-click GIS tools.</span>
         </li>
         <li>
-          <strong>Spatial Data / Data &amp; ETL Engineer</strong>
-          <span>Building automated ingestion, cleaning, transformation (dbt, Python, SQL), and validation workflows where data accuracy, structure, and reliability matter.</span>
+          <strong>Spatial Data / Data and ETL Engineer</strong>
+          <span>Building automated ingestion, cleaning, transformation, and validation workflows with Python, SQL, and dbt, where data accuracy and reliability matter.</span>
         </li>
         <li>
           <strong>Backend or Full-Stack Engineer (Python / TypeScript)</strong>
-          <span>Building APIs (FastAPI, Django REST), relational/event-driven backends (PostgreSQL, Redis, CQRS/outbox patterns), and web interfaces (Next.js, React) for small-to-midsize teams or fast-moving product environments.</span>
+          <span>Building APIs with FastAPI and Django REST, relational and event-driven backends with PostgreSQL and Redis, and web interfaces with Next.js and React.</span>
         </li>
         <li>
-          <strong>Cloud &amp; DevOps-Oriented Application Engineer</strong>
-          <span>Setting up containerized deployments (Docker), Infrastructure as Code (Terraform, CloudFormation), CI/CD pipelines, and monitoring (Prometheus, Grafana) on cloud platforms like GCP or AWS.</span>
+          <strong>Cloud and DevOps-Oriented Application Engineer</strong>
+          <span>Setting up containerized deployments with Docker, Infrastructure as Code with Terraform, CI/CD pipelines, and monitoring with Prometheus and Grafana on GCP and other cloud platforms.</span>
         </li>
         <li>
-          <strong>Applied AI / Data Pipeline Builder (Early-Stage / Prototyping)</strong>
-          <span>Turning unstructured or domain-specific data (such as agricultural or spatial data) into usable APIs and applications, as shown by my hackathon win and applied projects.</span>
+          <strong>Applied AI / Data Pipeline Builder</strong>
+          <span>Turning domain-specific data, such as agricultural prices or satellite imagery, into usable APIs and validation tools, as shown by RealitySync and Pulse Price AI.</span>
         </li>
       </ul>
-      <p class="intro">I am an ambassador for Stardust Odyssey, and a member of the Space Generation Advisory Council. I work between Nairobi and Kampala.</p>
+      <p class="intro">I am an ambassador for Stardust Odyssey, and a member of the Space Generation Advisory Council. I work between Nairobi, Kenya and Kampala, Uganda.</p>
       <div class="about-grid">
         <section class="panel">
           <h2>Training</h2>
-          <p class="detail">BSc Geospatial Engineering, University of Nairobi, 2016–2025. Second Class Honours, Lower Division. Degree conferred September 2025. Coursework included Digital Image Processing, Digital Photogrammetry, Remote Sensing, Geoinformation Systems, Adjustment Theory, Geospatial Statistics, and Numerical Methods.</p>
-          <p class="detail">Final-year project, May 2025: flood extent mapping and damage assessment in Nyatike, Migori, in Google Earth Engine. I mapped flood extent from Sentinel-1 and land cover from Sentinel-2 with a Random Forest classifier, then combined the two to assess the damage. I could not check the maps on the ground: the water had gone, and the satellite may not have passed while the area was flooded.</p>
+          <p class="detail">BSc Geospatial Engineering, University of Nairobi, 2016 to 2025. Second Class Honours, Lower Division. Degree conferred September 2025. Coursework included Digital Image Processing, Digital Photogrammetry, Remote Sensing, Geoinformation Systems, Adjustment Theory, Geospatial Statistics, and Numerical Methods.</p>
+          <p class="detail">Final-year project: flood extent and land cover mapping in Nyatike, Migori. I mapped flood extent with Sentinel-1 radar (4,366 hectares) and Sentinel-2 land cover with a Random Forest classifier (91.78% accuracy, kappa 0.897). The flood receded in days and satellite revisit was too slow to track it, so no independent field survey existed to verify the maps.</p>
           <p class="detail"><a href="https://www.credly.com/badges/84fef01d-e22d-4148-9c48-96d5b0b92c8d" target="_blank" rel="noopener noreferrer">Kubernetes and Cloud Native Associate</a>, The Linux Foundation. Issued 5 June 2025, expires 6 June 2027. Certificate <a href="https://training.linuxfoundation.org/certification/verify/" target="_blank" rel="noopener noreferrer">LF-fcvselgx2z</a>.</p>
           <p class="detail"><a href="https://www.credly.com/badges/946ace4a-e3fc-4e9c-ad5e-4ecab583eac5" target="_blank" rel="noopener noreferrer">Kubernetes and Cloud Native Essentials</a>, The Linux Foundation. Issued 17 May 2025. This is the course. The exam above is the certificate.</p>
           <p class="detail"><a href="https://www.credly.com/badges/3bf4ee52-e4f4-470e-9243-aa8a87cfe063" target="_blank" rel="noopener noreferrer">Data Fundamentals with Capstone Project</a>, IBM SkillsBuild. Issued 21 June 2025.</p>
@@ -79,15 +84,14 @@
         </section>
         <section class="panel">
           <h2>How I work</h2>
-          <p class="detail">I am Lead Software Engineer at Shwari Phones / Affordable Gadgets KE, from January 2025. Staff were recording sales, stock, and the day’s cash by hand. I built the ERP with Django REST and Next.js, with separate roles for sales, stock, and finance. M-Pesa, including STK push, callbacks, and refunds, and Pesapal record each payment when it is made. JWT login and a TypeScript client generated from the OpenAPI spec keep the shop and the admin on the same API. The deploy on GCP Compute Engine, with Docker and Terraform, saves about $40 a month in deployment costs.</p>
-          <p class="detail">Buyers of second-hand phones wanted to check a phone’s condition before paying, so the storefront went from direct checkout to a WhatsApp enquiry. A Grafana dashboard shows how customers used the site. Cart adds rose from an average of 14 a month before June to 37 a month after, and 844 users have registered since June, as of 14 December 2026. The storefront is <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">affordable-gadgetske.com</a>.</p>
-          <p class="detail">RealitySync is the map I am building for model validation. A model, or a person, produces outlines of buildings and fields. Those outlines are often a few meters off, especially on irregular plots. The site shows each polygon on the satellite or aerial image it came from, scores how well the boundary matches the pixels, and sends the weak ones to a reviewer. The reviewer adjusts the vertices until the outline sits on the image. Both outlines are kept, and the corrections become training data. It uses FastAPI, PostgreSQL/PostGIS, dbt, and Next.js with MapLibre, and it is deployed on GCP Cloud Run with Docker and Terraform. It is still under development. The poster was accepted for IEEE AP-GARSS 2026.</p>
-          <p class="detail">Pulse Price started from a market price a farmer on a basic phone could not get. Gemini extracts the prices from unstructured text. A separate FastAPI service sends them over USSD, so a malformed model response never reaches the user. EventFlow reads event posters and adds the event to a calendar, with Prometheus and Grafana on the API.</p>
-          <p class="detail">The sites can be visited. The code behind Affordable Gadgets, FELBright, SCALE, EventFlow, the ministry, and Climate Pulse stays private. I will walk through it.</p>
+          <p class="detail">Since October 2025 I have been Lead Software Engineer at Shwari Phones / Affordable Gadgets KE. I built and deployed the ERP and storefront with Django REST, PostgreSQL, Next.js, M-Pesa, and Pesapal. JWT login and a TypeScript client generated from the OpenAPI spec keep the shop and the admin on the same API. The storefront has 844 registered users as of December 2026. I monitor API and business metrics with Prometheus and Grafana on GCP. The storefront is <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">affordable-gadgetske.com</a>.</p>
+          <p class="detail">RealitySync scores machine-learning building and field outlines against satellite or aerial imagery using STAC, rio-tiler, K-means, active contour, and PostGIS. Weak predictions go to a reviewer. Both outlines are kept, and the corrections become training data. It is deployed on GCP Cloud Run with Docker and Terraform. It is still under development. An abstract on the work was accepted for a poster at the 2026 IEEE AP-GARSS symposium. I could not attend for lack of travel funds.</p>
+          <p class="detail">Pulse Price AI is the agricultural price API from the Africa AI Week Hackathon in June 2025. Gemini extracts the prices from unstructured text. A separate FastAPI service sends them over USSD, so a malformed model response never reaches the user.</p>
+          <p class="detail">The sites can be visited. The code behind Affordable Gadgets, SCALE, and other private work stays private. I will walk through it.</p>
         </section>
         <section class="panel">
           <h2>Leadership</h2>
-          <p class="detail">Ambassador, <a href="https://stardustinc.ca/" target="_blank" rel="noopener noreferrer">Stardust Odyssey</a>, 2024–present. Ambassadors represent Stardust and run workshops and mentoring in their communities.</p>
+          <p class="detail">Ambassador, <a href="https://stardustinc.ca/" target="_blank" rel="noopener noreferrer">Stardust Odyssey</a>, 2024 to present. Ambassadors represent Stardust and run workshops and mentoring in their communities.</p>
           <p class="detail">Member, Space Generation Advisory Council.</p>
           <p class="detail">International Service Director and Public Relations Director, Rotaract Club of the University of Nairobi. As Public Relations Director, I ran social media and branding campaigns that raised engagement by 5%.</p>
           <p class="detail">Team lead for a one-month data science project at Moringa, 2021.</p>
@@ -99,15 +103,15 @@
             <span>TypeScript</span>
             <span>React</span>
             <span>Next.js</span>
-            <span>Vite</span>
-            <span>Django</span>
+            <span>Django REST</span>
             <span>FastAPI</span>
             <span>PostgreSQL</span>
             <span>PostGIS</span>
             <span>Redis</span>
-            <span>pgvector</span>
             <span>MapLibre</span>
-            <span>rasterio</span>
+            <span>Rasterio</span>
+            <span>STAC</span>
+            <span>rio-tiler</span>
             <span>Earth Engine</span>
             <span>dbt</span>
             <span>DuckDB</span>
@@ -115,33 +119,29 @@
             <span>Terraform</span>
             <span>Cloud Build</span>
             <span>Cloud Run</span>
-            <span>GitHub Actions</span>
-            <span>Nginx</span>
             <span>Prometheus</span>
             <span>Grafana</span>
             <span>k6</span>
-            <span>Supabase</span>
             <span>Gemini</span>
             <span>M-Pesa</span>
             <span>Pesapal</span>
-            <span>Stripe</span>
           </div>
         </section>
       </div>
       <section class="role-block contact-block" id="contact">
         <h2>Get in touch</h2>
-        <p class="intro">I split my time between Nairobi and Kampala. Email is the fastest way to reach me—if you have a role or project involving geospatial software, data engineering, backend services, or infrastructure, drop a note to <a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a>. Much of my production code lives in private repos, and I am always glad to do a live walkthrough.</p>
+        <p class="intro">Email: <a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a></p>
         <p class="reach"><a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a></p>
         <a class="whatsapp" href="https://wa.me/254727504393" target="_blank" rel="noopener noreferrer">
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 17.8L1 23l5.3-1.4A11 11 0 0 0 20.5 3.5zM12 20.5a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.2.8.9-3.1-.2-.3A9.1 9.1 0 1 1 12 20.5zm5-6.8c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.2-.3a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c.5.2 1 .4 1.5.6a3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
           WhatsApp
         </a>
         <ul class="contact-list">
+          <li><a href="mailto:okwaretom12@gmail.com">Email <span>okwaretom12@gmail.com</span></a></li>
+          <li><a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub <span>github.com/Orusaki-tech</span></a></li>
+          <li><a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn <span>linkedin.com/in/tom-okware-543abb218</span></a></li>
+          <li><a href="https://orusaki-tech.github.io/portfolio/">Portfolio <span>orusaki-tech.github.io/portfolio</span></a></li>
           <li><a href="tel:+254727504393">Phone <span>+254 727 504 393</span></a></li>
-          <li><a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub <span>Orusaki-tech</span></a></li>
-          <li><a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Tom Okware</span></a></li>
-          <li><a href="https://x.com/OkwareTomPo" target="_blank" rel="noopener noreferrer">X <span>OkwareTomPo</span></a></li>
-          <li><a href="https://www.credly.com/users/okware-tom" target="_blank" rel="noopener noreferrer">Credly <span>okware-tom</span></a></li>
         </ul>
       </section>
     </div>

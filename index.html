@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Okware Tom Polycarp — Geospatial engineer and software developer</title>
-  <meta name="description" content="Okware Tom Polycarp, geospatial, software and data engineer. Spatial data, APIs, and cloud deploys, between Nairobi and Kampala.">
+  <title>Okware Tom Polycarp, Geospatial Software, Data and Cloud Engineer</title>
+  <meta name="description" content="Okware Tom Polycarp builds geospatial data systems and validation tools in Python and TypeScript, between Nairobi, Kenya and Kampala, Uganda.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;1,400&family=Instrument+Serif&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=2">
+  <link rel="stylesheet" href="css/site.css?v=3">
   <script>
     (function () {
       var saved = localStorage.getItem("theme");
       var theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
       document.documentElement.setAttribute("data-theme", theme);
-      var roles = ["interface", "frontend", "backend", "geospatial", "data", "devops", "monitoring", "contact"];
+      var roles = ["geospatial", "backend", "frontend", "data", "devops", "monitoring", "interface", "contact"];
       var hash = location.hash.slice(1);
       document.documentElement.setAttribute("data-role", roles.indexOf(hash) === -1 ? "none" : hash);
     })();
@@ -24,7 +24,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="index.html">Okware<span>Nairobi · Kampala</span></a>
+      <a class="wordmark" href="index.html">Okware<span>Nairobi, Kenya and Kampala, Uganda</span></a>
       <div class="header-actions">
         <nav class="desk-nav" aria-label="Primary">
           <a href="index.html" aria-current="page">Roles</a>
@@ -41,285 +41,269 @@
     <div class="shell">
       <h1>Okware Tom Polycarp</h1>
       <p class="role">Geospatial engineer and software developer.</p>
-      <p class="intro">My main interest is model validation. In my final-year project I could not check the flood maps on the ground: the water in Nyatike had gone, and the satellite may not have passed while the area was flooded. I then designed, built, and deployed the storefront and ERP for Shwari Phones / Affordable Gadgets KE, where I am Lead Software Engineer from January 2025. The storefront has had 844 registered users since June, and a Grafana dashboard shows how they behave. I am now building RealitySync, a map for checking machine-learning outlines of buildings and fields against satellite or aerial imagery, and turning the corrections into training data. The poster was accepted for IEEE AP-GARSS 2026.</p>
+      <p class="headline">Geospatial Software, Data and Cloud Engineer</p>
+      <p class="intro">I build geospatial data systems and validation tools in Python and TypeScript. My main interest is checking whether machine-learning outputs can be trusted when independent ground truth is missing or delayed.</p>
+      <p class="intro">In my final-year project at the University of Nairobi (BSc Geospatial Engineering, conferred September 2025), I mapped flood extent in Nyatike, Migori, using Sentinel-1 radar (4,366 hectares) and Sentinel-2 land cover with a Random Forest classifier (91.78% accuracy, kappa 0.897). The flood receded in days and satellite revisit was too slow to track it, so no independent field survey existed to verify the maps. That gap shaped my current focus on model validation.</p>
+      <p class="intro">Since October 2025 I have worked as Lead Software Engineer at Shwari Phones / Affordable Gadgets KE, where I built and deployed an ERP and storefront using Django REST, PostgreSQL, Next.js, M-Pesa, and Pesapal. The storefront has 844 registered users as of December 2026, and I monitor API and business metrics with Prometheus and Grafana on GCP.</p>
+      <p class="intro">I am currently building RealitySync, a platform that scores machine-learning building and field outlines against satellite or aerial imagery using STAC, rio-tiler, K-means, active contour, and PostGIS, and routes weak predictions to human reviewers so corrections become training data. An abstract on the work was accepted for a poster at the 2026 IEEE AP-GARSS symposium, though I could not attend for lack of travel funds.</p>
+      <p class="intro">I also completed a mineral screening study in western South Sudan using ASTER, ALOS-2, and SRTM, and won the Africa AI Week Hackathon in June 2025 with Pulse Price AI, an agricultural price API. I hold the KCNA (Kubernetes and Cloud Native Associate) certification.</p>
       <p class="section-label">What I am best suited for</p>
       <ul class="capabilities">
         <li>
           <strong>Geospatial Software / Cloud GIS Engineer</strong>
-          <span>Roles that need someone who understands spatial data (PostGIS, GeoJSON, Rasterio, satellite imagery) and can write production Python/TypeScript code, build APIs, and automate data pipelines—rather than relying solely on point-and-click GIS tools.</span>
+          <span>Roles that need someone who works with spatial data (PostGIS, GeoJSON, Rasterio, STAC, satellite imagery) and writes production Python and TypeScript code, builds APIs, and automates data pipelines rather than relying only on point-and-click GIS tools.</span>
         </li>
         <li>
-          <strong>Spatial Data / Data &amp; ETL Engineer</strong>
-          <span>Building automated ingestion, cleaning, transformation (dbt, Python, SQL), and validation workflows where data accuracy, structure, and reliability matter.</span>
+          <strong>Spatial Data / Data and ETL Engineer</strong>
+          <span>Building automated ingestion, cleaning, transformation, and validation workflows with Python, SQL, and dbt, where data accuracy and reliability matter.</span>
         </li>
         <li>
           <strong>Backend or Full-Stack Engineer (Python / TypeScript)</strong>
-          <span>Building APIs (FastAPI, Django REST), relational/event-driven backends (PostgreSQL, Redis, CQRS/outbox patterns), and web interfaces (Next.js, React) for small-to-midsize teams or fast-moving product environments.</span>
+          <span>Building APIs with FastAPI and Django REST, relational and event-driven backends with PostgreSQL and Redis, and web interfaces with Next.js and React.</span>
         </li>
         <li>
-          <strong>Cloud &amp; DevOps-Oriented Application Engineer</strong>
-          <span>Setting up containerized deployments (Docker), Infrastructure as Code (Terraform, CloudFormation), CI/CD pipelines, and monitoring (Prometheus, Grafana) on cloud platforms like GCP or AWS.</span>
+          <strong>Cloud and DevOps-Oriented Application Engineer</strong>
+          <span>Setting up containerized deployments with Docker, Infrastructure as Code with Terraform, CI/CD pipelines, and monitoring with Prometheus and Grafana on GCP and other cloud platforms.</span>
         </li>
         <li>
-          <strong>Applied AI / Data Pipeline Builder (Early-Stage / Prototyping)</strong>
-          <span>Turning unstructured or domain-specific data (such as agricultural or spatial data) into usable APIs and applications, as shown by my hackathon win and applied projects.</span>
+          <strong>Applied AI / Data Pipeline Builder</strong>
+          <span>Turning domain-specific data, such as agricultural prices or satellite imagery, into usable APIs and validation tools, as shown by RealitySync and Pulse Price AI.</span>
         </li>
       </ul>
       <p class="socials">
         <a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a>
-        <a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub · Orusaki-tech</a>
-        <a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn · Tom Okware</a>
-        <a href="https://x.com/OkwareTomPo" target="_blank" rel="noopener noreferrer">X · OkwareTomPo</a>
+        <a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub: Orusaki-tech</a>
+        <a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn: Tom Okware</a>
       </p>
       <p class="chip-prompt">Choose a chip to see the work done in that area.</p>
-      <nav class="jumps" aria-label="Roles">
-        <a href="#interface">UI/UX</a>
-        <a href="#frontend">Frontend</a>
-        <a href="#backend">Backend</a>
+      <nav class="jumps" aria-label="Projects">
         <a href="#geospatial">Geospatial</a>
-        <a href="#data">Data</a>
-        <a href="#devops">DevOps</a>
+        <a href="#backend">Backend</a>
+        <a href="#frontend">Frontend</a>
+        <a href="#data">Data and ETL</a>
+        <a href="#devops">DevOps and Cloud</a>
         <a href="#monitoring">Monitoring</a>
+        <a href="#interface">UI/UX</a>
         <a href="#contact">Get in touch</a>
       </nav>
 
-      <section class="role-block" id="interface">
-        <h2>Interface</h2>
-        <p class="intro">Each of these started with something that was stuck. I worked out the flow, then I built the page.</p>
+      <section class="role-block" id="geospatial">
+        <h2>Geospatial</h2>
+        <p class="intro">These are the maps, satellite studies, and validation tools.</p>
         <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Shop</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets</h2>
-            <p class="summary">Staff were recording sales, stock, and the day’s cash by hand. I built the ERP in Django REST and Next.js, with separate roles for sales, stock, and finance. Buyers of second-hand phones wanted to check a phone’s condition before paying, so the storefront went from direct checkout to a WhatsApp enquiry. Cart adds rose from an average of 14 a month before June to 37 a month after, and 844 users have registered since June, as of 14 December 2026.</p>
-            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
-              <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
-            </a>
+            <div class="entry-top"><span class="tag">Validation</span><span class="tag">Open source</span></div>
+            <h2>RealitySync: Geospatial Data Validation Platform</h2>
+            <p class="summary">RealitySync scores machine-learning building and field outlines against satellite or aerial imagery using STAC, rio-tiler, K-means, active contour, and PostGIS. Weak predictions go to a human reviewer, and the corrections become training data. An abstract on the work was accepted for a poster at the 2026 IEEE AP-GARSS symposium. I could not attend for lack of travel funds. The platform is still under development.</p>
             <p class="links">
-              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
-            </p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Firm</span><span class="tag">Live</span></div>
-            <h2>FELBright &amp; Co.</h2>
-            <p class="summary">FELBright &amp; Co., an accounting firm, needed a public site, a CPA academy, and reading groups, with sign-in for students and faculty. I built those. It is live at felbright.com.</p>
-            <a class="shot-link" href="https://felbright.com" target="_blank" rel="noopener noreferrer">
-              <img class="shot" src="images/felbright.png" alt="FELBright and Co. homepage, with audit, tax, and CPA Academy services." width="1280" height="800">
-            </a>
-            <p class="links"><a href="https://felbright.com" target="_blank" rel="noopener noreferrer">felbright.com</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Community</span><span class="tag">Live</span></div>
-            <h2>SCALE</h2>
-            <p class="summary">A sentence on the site had to wait on a developer. SCALE works with women, girls, and young people in Luweero. They change the words and pictures in the browser.</p>
-            <a class="shot-link" href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">
-              <img class="shot" src="images/scale.png" alt="SCALE homepage, with the Luweero District hero and a call to learn more or donate." width="1280" height="800">
-            </a>
-            <p class="links"><a href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">scaleinitative.com</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Events</span><span class="tag">Private</span></div>
-            <h2>EventFlow</h2>
-            <p class="summary">Many people find events on Instagram and TikTok and have no easy way to save them. EventFlow reads the poster, pulls out details such as the ticket price, and adds the event to the user’s calendar with reminders. Organisers get the links connected to their posts. Prometheus and Grafana watch the API. The code stays private.</p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Ministry</span><span class="tag">Private</span></div>
-            <h2>World Healing Trinity Place</h2>
-            <p class="summary">A visitor needed to read what the ministry does: worship, a healing ministry, vocational training, and a way to give. World Healing Trinity Place is on Trinity Heights Road in Kampala. I built that site. The code stays private.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="role-block" id="frontend">
-        <h2>Frontend engineering</h2>
-        <p class="intro">Same problems. This is the half that runs in the browser.</p>
-        <div class="list">
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Next.js</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets storefront</h2>
-            <p class="summary">Buyers of second-hand phones wanted to check a phone’s condition before paying, so the Next.js storefront went from direct checkout to a WhatsApp enquiry. Cart adds rose from an average of 14 a month before June to 37 a month after. 844 users have registered since June, as of 14 December 2026.</p>
-            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
-              <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
-            </a>
-            <p class="links">
-              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
-            </p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">React</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets admin</h2>
-            <p class="summary">Sales, stock, and the day’s cash were being recorded by hand. The admin has separate roles for sales, stock, and finance, JWT login, and dashboards for stock and finances. The console stays private.</p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Next.js</span><span class="tag">Private</span></div>
-            <h2>EventFlow web</h2>
-            <p class="summary">Next.js is the page where a poster becomes a saved event, with the ticket price and a calendar reminder. Organisers see the links connected to their posts. The code stays private.</p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">MapLibre</span><span class="tag">Public code</span></div>
-            <h2>RealitySync map</h2>
-            <p class="summary">A machine-learning outline of a building or a field has to be seen on the image it came from. This Next.js and MapLibre screen scores the polygon, sends the weak ones to a reviewer, and lets them drag the vertices. The model’s original outline and the corrected one are both kept. It is still under development.</p>
-            <p class="links">
-              <a href="geo.html">Geospatial write-up</a>
+              <a href="geo.html">Full write-up</a>
               <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
             </p>
           </article>
           <article class="entry">
-            <div class="entry-top"><span class="tag">Vite</span><span class="tag">Live</span></div>
-            <h2>FELBright, SCALE, and the ministry site</h2>
-            <p class="summary">FELBright needed a public site, a CPA academy, reading groups, and sign-in for students and faculty. SCALE’s staff in Luweero needed to change a sentence without waiting on a developer, so they edit the site in the browser. The ministry needed a page a visitor could read.</p>
+            <div class="entry-top"><span class="tag">Floods</span><span class="tag">Degree project</span></div>
+            <h2>Flood Extent and Land Cover Mapping, Nyatike, Migori</h2>
+            <p class="summary">I mapped flood extent in Nyatike, Migori, using Sentinel-1 radar (4,366 hectares) and Sentinel-2 land cover with a Random Forest classifier (91.78% accuracy, kappa 0.897). The flood receded in days and satellite revisit was too slow to track it, so no independent field survey existed to verify the maps.</p>
+            <p class="links"><a href="geo.html">Full write-up</a></p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Minerals</span><span class="tag">Public code</span></div>
+            <h2>Mineral Screening Study, Western South Sudan</h2>
+            <p class="summary">I screened a study area in western South Sudan with ASTER, ALOS-2, and SRTM. ASTER picks out clay, iron, and carbonate. ALOS-2 picks out breaks in the ground. SRTM gives the terrain.</p>
             <p class="links">
-              <a href="https://felbright.com" target="_blank" rel="noopener noreferrer">felbright.com</a>
-              <a href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">SCALE</a>
+              <a href="geo.html">Full write-up</a>
+              <a href="https://github.com/Orusaki-tech/mining" target="_blank" rel="noopener noreferrer">GitHub</a>
             </p>
           </article>
         </div>
       </section>
 
       <section class="role-block" id="backend">
-        <h2>Backend engineering</h2>
-        <p class="intro">The stock, the payment, and the map still had a problem after the page was built. This is the part that answers them.</p>
+        <h2>Backend</h2>
+        <p class="intro">These are the APIs and services behind the shop, the price feed, and the validation platform.</p>
         <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Django</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets API</h2>
-            <p class="summary">Payments were being receipted by hand. Django REST records each M-Pesa payment when it is made, including STK push, callbacks, and refunds, and Pesapal. JWT login with role-based access keeps sales, stock, and finance apart. A TypeScript client generated from the OpenAPI spec keeps the shop and the admin on the same API. The code stays private.</p>
+            <div class="entry-top"><span class="tag">Django REST</span><span class="tag">Live</span></div>
+            <h2>Shwari Phones / Affordable Gadgets KE: ERP and Storefront API</h2>
+            <p class="summary">I built the ERP and storefront API with Django REST and PostgreSQL. M-Pesa and Pesapal record each payment. JWT login keeps sales, stock, and finance apart. A TypeScript client generated from the OpenAPI spec keeps the shop and the admin on the same API. The code stays private.</p>
             <p class="links">
               <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
               <a href="docs/affordable-gadgets.html">Storefront API reference</a>
             </p>
           </article>
           <article class="entry">
-            <div class="entry-top"><span class="tag">FastAPI</span><span class="tag">Live</span></div>
-            <h2>EventFlow API</h2>
-            <p class="summary">FastAPI reads the event poster, keeps details such as the ticket price, and adds the event to the user’s calendar with reminders. PostgreSQL holds the records and Redis sits beside the API. Prometheus and Grafana watch it. The code stays private.</p>
-          </article>
-          <article class="entry">
             <div class="entry-top"><span class="tag">FastAPI</span><span class="tag">Public code</span></div>
-            <h2>Pulse Price AI</h2>
-            <p class="summary">Farmers on basic phones could not get market prices. First place at Africa AI Week 2025. I used Gemini to extract prices from unstructured text and served them over USSD through a separate FastAPI service, so a malformed model response never reaches the user.</p>
+            <h2>Pulse Price AI: Agricultural Price API</h2>
+            <p class="summary">Pulse Price AI is an agricultural price API. Gemini extracts prices from unstructured text. A separate FastAPI service serves them over USSD, so a malformed model response never reaches the user. It won the Africa AI Week Hackathon in June 2025.</p>
             <p class="links">
               <a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a href="docs/pulse-price.html">API reference</a>
             </p>
           </article>
-        </div>
-      </section>
-
-      <section class="role-block" id="geospatial">
-        <h2>Geospatial software and data</h2>
-        <p class="intro">This is the work the degree was for. The flood maps could not be checked on the ground. RealitySync is where I took that problem.</p>
-        <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Outlines</span><span class="tag">Open source</span></div>
-            <h2>RealitySync</h2>
-            <p class="summary">Machine-learning outlines of buildings and fields are often a few meters off the image. RealitySync shows each polygon on the satellite or aerial imagery it came from, scores how well the boundary matches the pixels, and sends the weak ones to a reviewer. The reviewer adjusts the vertices until the outline sits on the image. The model’s original outline and the corrected one are both kept, and the corrections become training data. Accepted as a poster at IEEE AP-GARSS 2026. It is still under development.</p>
+            <div class="entry-top"><span class="tag">FastAPI</span><span class="tag">Open source</span></div>
+            <h2>RealitySync: FastAPI and PostGIS Validation Service</h2>
+            <p class="summary">The RealitySync service is FastAPI on PostgreSQL and PostGIS. It scores each outline against the imagery, stores the model outline and the corrected outline, and keeps the warehouse ready for the next review.</p>
             <p class="links">
               <a href="geo.html">Full write-up</a>
               <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
             </p>
           </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Tana River</span><span class="tag">Private</span></div>
-            <h2>Climate Pulse</h2>
-            <p class="summary">Tana River needed climate, health, and gender-based violence on one map, including where emergency obstetric care does not reach. That map is Climate Pulse. The repository stays private. I will walk through it.</p>
-            <p class="links"><a href="geo.html">Full write-up</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Earth Engine</span><span class="tag">Public code</span></div>
-            <h2>Mining satellite study</h2>
-            <p class="summary">The question was what had changed in that ground between 2001–2006 and 2023–2024. The box is about 4.8°N–5.1°N and 29.3°E–29.6°E. ASTER for clay, iron, and carbonate. PALSAR for the breaks in the ground. SRTM for the shape of it.</p>
-            <p class="links">
-              <a href="geo.html">Full write-up</a>
-              <a href="https://github.com/Orusaki-tech/mining" target="_blank" rel="noopener noreferrer">GitHub</a>
-            </p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">ArcGIS Pro</span><span class="tag">Public</span></div>
-            <h2>Elephant mortality in Zimbabwe</h2>
-            <p class="summary">The question was where elephants died in Zimbabwe, and the cause on the record. I mapped that in ArcGIS Pro. The PDF is the whole deliverable.</p>
-            <p class="links">
-              <a href="https://github.com/Orusaki-tech/Elephant-Mortality-In-Zimbabwe" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <a href="https://github.com/Orusaki-tech/Elephant-Mortality-In-Zimbabwe/blob/main/Okware%20Tom%20Elephant%20Mortality%20Assignment.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
-            </p>
-          </article>
         </div>
       </section>
 
-      <section class="role-block" id="data">
-        <h2>Data engineering</h2>
-        <p class="intro">The problem is getting the same figure when the pipeline runs again next month.</p>
+      <section class="role-block" id="frontend">
+        <h2>Frontend</h2>
+        <p class="intro">These are the screens a person opens in the browser.</p>
         <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Energy</span><span class="tag">Public code</span></div>
-            <h2>Virtual Power Plant</h2>
-            <p class="summary">Britain’s solar climbs in summer while demand falls. Ireland’s spot prices jump in winter. That was the question. I ran grid load, generation, and prices through pandas and dbt, and queried them in DuckDB.</p>
-            <p class="links"><a href="https://github.com/Orusaki-tech/Virtual-Power-Plant" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Markets</span><span class="tag">Public code</span></div>
-            <h2>Pulse Price AI</h2>
-            <p class="summary">Farmers on basic phones could not get market prices. First place at Africa AI Week 2025. Gemini extracts prices from unstructured text. A separate FastAPI service serves them over USSD, so a malformed model response never reaches the user.</p>
-            <p class="links"><a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Warehouse</span><span class="tag">Public code</span></div>
-            <h2>RealitySync and Climate Pulse</h2>
-            <p class="summary">A map and a table are only useful when they are looking at the same data. dbt models sit on PostGIS under RealitySync, and the same warehouse sits under Climate Pulse. The raster tiles are served beside that warehouse.</p>
-            <p class="links">
-              <a href="geo.html">Geospatial write-up</a>
-              <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">RealitySync</a>
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="role-block" id="devops">
-        <h2>DevOps</h2>
-        <p class="intro">The problem is a deploy I cannot stand up the same way next time. I passed KCNA in June 2025. What I run day to day is Docker Compose, GitHub Actions, Terraform on Google Cloud, and Cloud Build.</p>
-        <div class="list">
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Google Cloud</span><span class="tag">Live</span></div>
-            <h2>EventFlow</h2>
-            <p class="summary">The API, Caddy, and Redis had to come up together, and a change had to be tested before it went out. Terraform stands up the Google Cloud side. Docker Compose runs the API, with Caddy in front and Redis beside it. GitHub Actions tests it and deploys it.</p>
-            <p class="links">
-              <a href="systems.html">Operations write-up</a>
-            </p>
-          </article>
-          <article class="entry">
-            <div class="entry-top"><span class="tag">Deploy</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets</h2>
-            <p class="summary">I deployed the system on GCP Compute Engine with Docker and Terraform. That deploy saves about $40 a month in deployment costs. The storefront is at affordable-gadgetske.com.</p>
+            <div class="entry-top"><span class="tag">Next.js</span><span class="tag">Live</span></div>
+            <h2>Shwari Phones / Affordable Gadgets KE Storefront and Staff Console</h2>
+            <p class="summary">The Next.js storefront is search, filters, and a four-phone comparison. The staff console is where sales, stock, and finance work. The storefront has 844 registered users as of December 2026. The console stays private.</p>
+            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
+              <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
+            </a>
             <p class="links">
               <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
           <article class="entry">
-            <div class="entry-top"><span class="tag">Release</span><span class="tag">Live</span></div>
-            <h2>FELBright</h2>
-            <p class="summary">Getting a change onto felbright.com had to be a push to main, and it had to keep working. That is the release. Small, and it has been reliable.</p>
-            <p class="links"><a href="https://felbright.com" target="_blank" rel="noopener noreferrer">felbright.com</a></p>
+            <div class="entry-top"><span class="tag">MapLibre</span><span class="tag">Open source</span></div>
+            <h2>RealitySync Map View (Next.js and MapLibre)</h2>
+            <p class="summary">The RealitySync map is Next.js and MapLibre. A reviewer sees each outline on the satellite or aerial image, checks the score, and drags the vertices until the outline sits on the image.</p>
+            <p class="links">
+              <a href="geo.html">Geospatial write-up</a>
+              <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">TanStack Start</span><span class="tag">Live</span></div>
+            <h2>SCALE Browser Content Studio</h2>
+            <p class="summary">SCALE staff in Luweero edit the site in the browser. A sentence or a picture does not wait on a developer.</p>
+            <a class="shot-link" href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">
+              <img class="shot" src="images/scale.png" alt="SCALE homepage, with the Luweero District hero and a call to learn more or donate." width="1280" height="800">
+            </a>
+            <p class="links"><a href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">scaleinitative.com</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="role-block" id="data">
+        <h2>Data and ETL</h2>
+        <p class="intro">These are the pipelines I can run again and get the same figure.</p>
+        <div class="list">
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Energy</span><span class="tag">Public code</span></div>
+            <h2>Grid Load, Solar and Price Analysis, Great Britain and Ireland</h2>
+            <p class="summary">I ran grid load, solar generation, and prices for Great Britain and Ireland through pandas and dbt, and queried them in DuckDB. Britain’s solar climbs in summer while demand falls. Ireland’s spot prices jump in winter.</p>
+            <p class="links"><a href="https://github.com/Orusaki-tech/Virtual-Power-Plant" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Warehouse</span><span class="tag">Open source</span></div>
+            <h2>RealitySync PostGIS and dbt Warehouse</h2>
+            <p class="summary">dbt models sit on PostGIS under RealitySync. The raster tiles are served beside that warehouse, so the map and the table look at the same data.</p>
+            <p class="links">
+              <a href="geo.html">Geospatial write-up</a>
+              <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">RealitySync</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Markets</span><span class="tag">Public code</span></div>
+            <h2>Pulse Price AI Price Collection Pipeline</h2>
+            <p class="summary">The collection job asks Gemini for agricultural prices and writes them down. FastAPI only reads that store, and the price goes out over USSD to a basic phone.</p>
+            <p class="links"><a href="https://github.com/Orusaki-tech/ai-hack" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="role-block" id="devops">
+        <h2>DevOps and Cloud</h2>
+        <p class="intro">I passed KCNA in June 2025. The deploys use Docker, Terraform, GCP, and Cloud Build.</p>
+        <div class="list">
+          <article class="entry">
+            <div class="entry-top"><span class="tag">GCP</span><span class="tag">Live</span></div>
+            <h2>Shwari Phones Deployment (Docker, Terraform, GCP, Cloud Build)</h2>
+            <p class="summary">The Shwari Phones API runs in Docker on GCP. Terraform describes the machines, and Cloud Build puts the image there. The storefront is at affordable-gadgetske.com.</p>
+            <p class="links">
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Cloud Run</span><span class="tag">Open source</span></div>
+            <h2>RealitySync Deployment (GCP Cloud Run, Docker, Terraform)</h2>
+            <p class="summary">RealitySync is deployed on GCP Cloud Run with Docker and Terraform. The same stack can be stood up again from those files.</p>
+            <p class="links">
+              <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Multi-cloud</span><span class="tag">Public code</span></div>
+            <h2>Multi-cloud Free-tier Scripts</h2>
+            <p class="summary">The cloud-setup repository is a repeatable starting point for a multi-cloud environment.</p>
+            <p class="links"><a href="https://github.com/Orusaki-tech/cloud-setup" target="_blank" rel="noopener noreferrer">GitHub</a></p>
           </article>
         </div>
       </section>
 
       <section class="role-block" id="monitoring">
         <h2>Monitoring</h2>
-        <p class="intro">On the shop, the chart is there to see how customers used the storefront. On EventFlow, it is there to see a slow API before a customer reports it.</p>
+        <p class="intro">Prometheus and Grafana sit on the shop so API and business metrics are visible after deploy.</p>
         <div class="list">
           <article class="entry">
-            <div class="entry-top"><span class="tag">Grafana</span><span class="tag">Live</span></div>
-            <h2>EventFlow API dashboard</h2>
-            <p class="summary">A slow API or a server error should show on a chart before a customer reports it. The board is named EventFlow API. It shows request rate, how slow the slowest requests are, and the share of server errors. Prometheus and Grafana come up with the rest of the stack.</p>
+            <div class="entry-top"><span class="tag">Prometheus</span><span class="tag">Live</span></div>
+            <h2>Prometheus and Grafana API Dashboard, Shwari Phones</h2>
+            <p class="summary">I monitor the Shwari Phones API with Prometheus and Grafana on GCP. The board shows how the API is behaving after deploy.</p>
             <p class="links">
-              <a href="systems.html">Operations write-up</a>
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
             </p>
           </article>
           <article class="entry">
-            <div class="entry-top"><span class="tag">Grafana · k6</span><span class="tag">Live</span></div>
-            <h2>Affordable Gadgets dashboards</h2>
-            <p class="summary">I built a Grafana dashboard to see how customers were using the storefront. After the site moved from direct checkout to a WhatsApp enquiry, cart adds rose from an average of 14 a month before June to 37 a month after. 844 users have registered since June, as of 14 December 2026.</p>
+            <div class="entry-top"><span class="tag">Grafana</span><span class="tag">Live</span></div>
+            <h2>Business Metrics and Cart-add Funnel Dashboard</h2>
+            <p class="summary">A Grafana dashboard shows business metrics and the cart-add funnel on the storefront. The storefront has 844 registered users as of December 2026.</p>
             <p class="links">
               <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">k6</span><span class="tag">Live</span></div>
+            <h2>Load Testing with k6</h2>
+            <p class="summary">k6 load tests sit with the shop dashboards, so a slow or failing path shows up before a customer reports it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="role-block" id="interface">
+        <h2>UI/UX</h2>
+        <p class="intro">These are the flows a person uses: editing a page, finding a phone, and reviewing an outline.</p>
+        <div class="list">
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Studio</span><span class="tag">Live</span></div>
+            <h2>SCALE Content Studio (Image Revert History)</h2>
+            <p class="summary">SCALE staff change words and pictures in the browser. An editor can put the original photo back.</p>
+            <a class="shot-link" href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">
+              <img class="shot" src="images/scale.png" alt="SCALE homepage, with the Luweero District hero and a call to learn more or donate." width="1280" height="800">
+            </a>
+            <p class="links"><a href="https://scaleinitative.com/" target="_blank" rel="noopener noreferrer">scaleinitative.com</a></p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Shop</span><span class="tag">Live</span></div>
+            <h2>Shwari Phones Storefront (Search, Filter, Four-phone Comparison)</h2>
+            <p class="summary">The storefront is search, filters, and a comparison of four phones. A buyer can check a phone before leaving an enquiry.</p>
+            <a class="shot-link" href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">
+              <img class="shot" src="images/affordable-gadgets.png" alt="Affordable Gadgets storefront, with a budget search and a Samsung Galaxy Z Fold banner." width="1280" height="800">
+            </a>
+            <p class="links">
+              <a href="https://affordable-gadgetske.com" target="_blank" rel="noopener noreferrer">Storefront</a>
+            </p>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><span class="tag">Review</span><span class="tag">Open source</span></div>
+            <h2>RealitySync Reviewer Map</h2>
+            <p class="summary">The reviewer map puts a weak outline on the image it came from. The reviewer adjusts the vertices, and both the original outline and the corrected one are kept.</p>
+            <p class="links">
+              <a href="geo.html">Geospatial write-up</a>
+              <a href="https://github.com/Orusaki-tech/portal" target="_blank" rel="noopener noreferrer">GitHub</a>
             </p>
           </article>
         </div>
@@ -327,18 +311,18 @@
 
       <section class="role-block contact-block" id="contact">
         <h2>Get in touch</h2>
-        <p class="intro">I split my time between Nairobi and Kampala. Email is the fastest way to reach me—if you have a role or project involving geospatial software, data engineering, backend services, or infrastructure, drop a note to <a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a>. Much of my production code lives in private repos, and I am always glad to do a live walkthrough.</p>
+        <p class="intro">Email: <a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a></p>
         <p class="reach"><a href="mailto:okwaretom12@gmail.com">okwaretom12@gmail.com</a></p>
         <a class="whatsapp" href="https://wa.me/254727504393" target="_blank" rel="noopener noreferrer">
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 17.8L1 23l5.3-1.4A11 11 0 0 0 20.5 3.5zM12 20.5a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.2.8.9-3.1-.2-.3A9.1 9.1 0 1 1 12 20.5zm5-6.8c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.2-.3a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c.5.2 1 .4 1.5.6a3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
           WhatsApp
         </a>
         <ul class="contact-list">
+          <li><a href="mailto:okwaretom12@gmail.com">Email <span>okwaretom12@gmail.com</span></a></li>
+          <li><a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub <span>github.com/Orusaki-tech</span></a></li>
+          <li><a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn <span>linkedin.com/in/tom-okware-543abb218</span></a></li>
+          <li><a href="https://orusaki-tech.github.io/portfolio/">Portfolio <span>orusaki-tech.github.io/portfolio</span></a></li>
           <li><a href="tel:+254727504393">Phone <span>+254 727 504 393</span></a></li>
-          <li><a href="https://github.com/Orusaki-tech" target="_blank" rel="noopener noreferrer">GitHub <span>Orusaki-tech</span></a></li>
-          <li><a href="https://www.linkedin.com/in/tom-okware-543abb218/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Tom Okware</span></a></li>
-          <li><a href="https://x.com/OkwareTomPo" target="_blank" rel="noopener noreferrer">X <span>OkwareTomPo</span></a></li>
-          <li><a href="https://www.credly.com/users/okware-tom" target="_blank" rel="noopener noreferrer">Credly <span>okware-tom</span></a></li>
         </ul>
       </section>
     </div>
